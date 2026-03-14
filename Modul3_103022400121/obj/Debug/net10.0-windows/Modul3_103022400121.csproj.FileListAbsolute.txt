@@ -1,0 +1,16 @@
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\bin\Debug\net10.0-windows\Modul3_103022400121.exe
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\bin\Debug\net10.0-windows\Modul3_103022400121.deps.json
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\bin\Debug\net10.0-windows\Modul3_103022400121.runtimeconfig.json
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\bin\Debug\net10.0-windows\Modul3_103022400121.dll
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\bin\Debug\net10.0-windows\Modul3_103022400121.pdb
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.Form1.resources
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.csproj.GenerateResource.cache
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.GeneratedMSBuildEditorConfig.editorconfig
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.AssemblyInfoInputs.cache
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.AssemblyInfo.cs
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.csproj.CoreCompileInputs.cache
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.dll
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\refint\Modul3_103022400121.dll
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.pdb
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\Modul3_103022400121.genruntimeconfig.cache
+C:\TP KPL\Modul3_103022400121\Modul3_103022400121\obj\Debug\net10.0-windows\ref\Modul3_103022400121.dll
